@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Task 04</title>
+
+		<!-- Tailwind CSS -->
+		<script src="https://cdn.tailwindcss.com"></script>
+
+		<link rel="stylesheet" href="../styles/index.css" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script>
+			tailwind.config = {
+				darkMode: "class",
+			};
+		</script>
+
+		<style>
+			/* Opcional */
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				background: #fafafa;
+				color: #09090b;
+			}
+
+		</style>
+	</head>
+
+	<body class="poppins-regular">
+		<header class="text-center mb-6">
+            <h1 class="text-4xl font-bold text-center p-4">Lorem Ipsum</h1>
+                    <i class="destaque text-base text-slate-500">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet</i>
+        </header>
+
+		<div class="grid grid-cols-2 m-auto gap-3 w-[60%] text-center">
+
+			<div class="block p-6 bg-slate-100 border border-slate-300">
+				<h2 class="text-2xl font-bold">Block 1</h2>
+				<p class="text-justify mt-3">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+					auctor, nisl eget ultricies tincidunt, nisl nisl aliquam nisl, eget
+					ultricies nisl nisl eget nisl
+				</p>
+			</div>
+
+			<div class="block p-6 bg-slate-100 border border-slate-300">
+				<h2 class="text-2xl font-bold">Block 2</h2>
+				<p class="text-justify mt-3">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+					auctor, nisl eget ultricies tincidunt, nisl nisl aliquam nisl, eget
+					ultricies nisl nisl eget nisl
+				</p>
+			</div>
+
+			<div class="block p-6 bg-slate-100 border border-slate-300 col-start-1 col-end-3">
+				<h2 class="text-2xl font-bold">Block 3</h2>
+				<p class="text-justify mt-3">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+					auctor, nisl eget ultricies tincidunt, nisl nisl aliquam nisl, eget
+					ultricies nisl nisl eget nisl
+				</p>
+			</div>
+		</div>
+
+		<footer class="text-center">
+			<p class="text-sm text-slate-500 p-3">2026 &copy; All rights reserved.</p>
+		</footer>
+	</body>
+</html>

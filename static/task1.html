@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Task 01</title>
+
+		<!-- Tailwind CSS -->
+		<script src="https://cdn.tailwindcss.com"></script>
+
+		<link rel="stylesheet" href="../styles/index.css">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script>
+			tailwind.config = {
+				darkMode: "class",
+			};
+		</script>
+
+		<style>
+			/* Opcional */
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				background: #fafafa;
+				color: #09090b;
+				line-height: 1.6;
+			}
+
+			h1 {
+				font-family: "Times New Roman", Times, serif;
+			}
+		</style>
+	</head>
+
+	<body>
+		<header class="text-center">
+			<h1 class="p-4 text-3xl font-bold">Main Heading</h1>
+		</header>
+
+		<main class="w-1/2 bg-slate-100 border border-blue-300 m-auto p-3 poppins-regular">
+			<p class="text-md">
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor,
+				<b>nisl eget ultricies</b> tincidunt, nisl nisl aliquam nisl, eget
+				ultricies nisl nisl eget nisl. Sed euismod, nisl eget ultricies
+				tincidunt, nisl nisl aliquam nisl, eget ultricies nisl nisl
+				<a class="text-blue-800 underline =" href="#">eget nisl</a>.
+			</p>
+			<p class="text-md mt-2">
+				Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere
+				cubilia Curae; Nullam auctor, nisl eget ultricies tincidunt, nisl nisl
+				aliquam nisl, eget ultricies nisl nisl eget nisl. Sed euismod, nisl eget
+				ultricies <a class="text-blue-800 underline =" href="#">tincidunt</a>.
+			</p>
+		</main>
+
+		<footer class="text-center text-sm p-2">
+			<p>2026 &copy; All rights reserved.</p>
+		</footer>
+	</body>
+</html>
